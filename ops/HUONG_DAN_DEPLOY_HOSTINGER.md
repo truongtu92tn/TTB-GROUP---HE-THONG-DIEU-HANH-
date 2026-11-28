@@ -9,7 +9,30 @@
    - Import file `0001_init_schema.sql` (trong thư mục `release/sql-import-hostinger/` hoặc `database/migrations/`) → **Go**.
    - Nếu muốn chuyển toàn bộ 65 tài khoản và dữ liệu hiện tại: Import tiếp file `seed_from_sqlite.sql` (có sẵn trong `release/sql-import-hostinger/`, hoặc tạo mới bằng `python database/export_sqlite_to_mysql.py` / `DONG_BO_SQLITE_SANG_MYSQL.bat`).
 
-## 2. Đóng gói bản phát hành trên máy cá nhân
+## 2. Cách A — Deploy trực tiếp từ GitHub trên Hostinger Web Apps (Node.js)
+Phù hợp khi kết nối trực tiếp kho GitHub trên màn hình **Thiết lập xây dựng và đầu ra** của Hostinger:
+1. Chọn các thông số sau:
+   - **Framework cài đặt sẵn (Framework preset):** `Express`
+   - **Phiên bản Node:** `22.x` (hoặc `20.x`)
+   - **Thư mục gốc (Root directory):** `/` (hoặc `./` / để trống — **không** chọn `backend`)
+   - **Trình quản lý gói:** `npm`
+   - **Tệp đầu vào (Entry file):** `server.js`
+2. Trong mục **Biến môi trường**, thêm đầy đủ các biến:
+   ```env
+   NODE_ENV=production
+   TTB_HTTPS=1
+   TTB_BASE_PATH=
+   DB_HOST=127.0.0.1
+   DB_PORT=3306
+   DB_NAME=<tên DB đầy đủ>
+   DB_USER=<tên user DB đầy đủ>
+   DB_PASSWORD=<mật khẩu DB>
+   TTB_DATA_DIR=./private
+   ```
+   *(Nếu chạy ở thư mục con `/ttb`, đặt `TTB_BASE_PATH=/ttb`; script `ops/hostinger-build.mjs` sẽ tự suy ra `VITE_BASE_PATH=/ttb/` khi build).*
+3. Khi Hostinger chạy `npm install` ở thư mục gốc, `postinstall` trong `package.json` sẽ tự cài đặt và biên dịch cả `backend` (ra `backend/dist/server.js`) lẫn `frontend` (ra `frontend/dist/index.html`) rồi khởi chạy `server.js`.
+
+## 3. Cách B — Đóng gói bản phát hành `.zip` và upload thủ công
 - Nếu chạy **Domain riêng / Subdomain riêng** (ví dụ `https://ttb.tenmien.com/` hoặc `https://tenmienrieng.com/` — **Khuyên dùng**):
   ```powershell
   node ops/package-release.mjs
@@ -24,7 +47,7 @@
   - `release/ttb-hostinger.zip`: Gói ứng dụng upload lên Hostinger File Manager (đã build sẵn Frontend + Backend).
   - `release/sql-import-hostinger/`: Bộ file SQL import riêng vào phpMyAdmin (**không** upload thư mục này lên `public_html`).
 
-## 3. Tải lên và chạy trên Hostinger hPanel (Node.js)
+### Tải lên và chạy gói `.zip` trên Hostinger hPanel (Node.js)
 1. Trên hPanel → **Domains / Subdomains** → tạo subdomain (ví dụ `ttb.tenmien.com`).
 2. Vào **File Manager** → mở thư mục gốc ứng dụng (ví dụ `domains/tenmien.com/public_html/ttb` hoặc thư mục của subdomain).
 3. Upload `release/ttb-hostinger.zip` → **Extract** → xóa file `.zip` sau khi giải nén.
