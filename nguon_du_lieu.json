@@ -1,0 +1,17 @@
+{
+  "sources": [
+    {
+      "file": "TTBGROUP phân công công việc CBCVN.docx",
+      "sha256": "b7a4de2bf98d8b320fe08925d633e88a931a3f0749f119e80e1631c8ea445de0",
+      "status": "Đã dùng để khởi tạo danh mục; chưa thay xác nhận của lãnh đạo"
+    },
+    {
+      "file": "TTBGROUP_Quy_dinh_giao_viec_KPI_13112026.docx",
+      "sha256": "34f84a5a310519481476f7d3c62aa953aee4e6df3b7e006395f5829b6017f529",
+      "status": "Đã dùng để khởi tạo danh mục; chưa thay xác nhận của lãnh đạo"
+    }
+  ],
+  "personnel_count": 55,
+  "financial_actuals_imported": false,
+  "historical_reports_imported": false
+}

@@ -1,0 +1,15 @@
+node_modules/
+dist/
+release/
+.env
+.env.local
+.env.*.local
+.env.ftp
+private/
+.task-artifacts/
+database/seed_from_sqlite.sql
+*.log
+*.tsbuildinfo
+*.bak
+__pycache__/
+.DS_Store

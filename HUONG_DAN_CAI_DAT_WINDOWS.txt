@@ -1,0 +1,34 @@
+TTB GROUP - HUONG DAN CAI DAT WINDOWS
+======================================
+
+1. Giai nen file TTB_GROUP_Windows.zip vao mot thu muc de co dinh,
+   vi du: C:\\TTB_Dieu_hanh. Khong chay truc tiep tu trong file ZIP.
+
+2. Cai Python 3.10 tro len:
+   https://www.python.org/downloads/windows/
+   Trong qua trinh cai dat, danh dau "Add python.exe to PATH".
+   Sau khi cai xong, co the dong/mo lai cua so Windows.
+
+3. Mo thu muc TTB_Dieu_hanh va nhap dup KHOI_DONG_WINDOWS.bat.
+   Cua so den phai duoc giu mo khi he thong dang hoat dong.
+
+4. Tren may chu, mo Chrome/Edge va truy cap:
+   http://127.0.0.1:8765
+
+5. Lan dau, he thong tao thu muc private va file:
+   private\\TAI_KHOAN_KHOI_TAO.txt
+   File nay chua mat khau khoi tao cua quan_tri va chu_tich.
+   Chi nguoi duoc uy quyen duoc xem file; doi mat khau ngay sau dang nhap.
+   Khong gui file nay qua nhom chat/email chung.
+
+6. Dung may chu: quay lai cua so den va nhan Ctrl+C.
+
+LUU Y QUAN TRONG
+----------------
+- Bo cai nay la ban thu noi bo/pilot, chua phai he thong san xuat da nghiem thu.
+- Mac dinh chi truy cap duoc tren chinh may dang chay server.
+- De cac may Windows khac trong mang LAN truy cap, can cau hinh host/firewall
+  va kiem tra bao mat theo HUONG_DAN.md. Khong mo cong Python truc tiep ra Internet.
+- Du lieu nghiep vu va tai khoan duoc tao trong thu muc private. Sao luu thu muc
+  nay theo quy trinh; khong xoa khi dang su dung.
+- Khong co thu vien Python ben ngoai can cai them.

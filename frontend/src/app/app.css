@@ -1,0 +1,377 @@
+/* Giữ nguyên bảng màu thương hiệu TTB Group trên nền thiết kế DetNhuom_new */
+:root {
+  --nav: #132b2b;
+  --green: #127160;
+  --green-hover: #0e5b4d;
+  --ink: #193431;
+  --muted: #60736f;
+  --line: #dce5df;
+  --bg: #f4f6f2;
+  --paper: #ffffff;
+  --red: #b64334;
+  --amber: #936312;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 14px;
+}
+
+.page-center {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: var(--bg);
+}
+
+.login-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: var(--bg);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 430px;
+  border-radius: 14px !important;
+  border: 1px solid var(--line) !important;
+}
+
+.ttb-layout {
+  display: grid;
+  grid-template-columns: 238px 1fr;
+  min-height: 100vh;
+}
+
+.ttb-sidebar {
+  background: var(--nav);
+  color: #e4eeea;
+  padding: 22px 14px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.brand-image {
+  margin: 0 6px 8px;
+}
+
+.brand-logo {
+  display: block;
+  width: 100%;
+  max-width: 190px;
+  height: auto;
+  object-fit: contain;
+}
+
+.side-caption {
+  font-size: 11px;
+  letter-spacing: 0.8px;
+  color: #a9beb7;
+  margin: 0 8px 22px;
+}
+
+.ttb-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+}
+
+.ttb-nav-btn {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  color: #c2d3cc;
+  border: 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.15s, color 0.15s;
+}
+
+.ttb-nav-btn:hover,
+.ttb-nav-btn.active {
+  background: #2b4944;
+  color: #ffffff;
+}
+
+.ttb-nav-btn.parent {
+  font-weight: 700;
+}
+
+.handoff-submenu {
+  padding-left: 10px;
+  border-left: 1px solid #49645c;
+  margin-left: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.handoff-submenu .ttb-nav-btn {
+  font-size: 13px;
+  padding: 8px 10px;
+}
+
+.nav-count {
+  display: inline-block;
+  min-width: 20px;
+  text-align: center;
+  border-radius: 10px;
+  padding: 1px 6px;
+  background: #405c55;
+  color: #ffffff;
+  font-size: 11px;
+}
+
+.side-footer {
+  font-size: 12px;
+  color: #acc3b8;
+  line-height: 1.65;
+  margin: 20px 8px 4px;
+}
+
+.ttb-main {
+  padding: 24px 28px;
+  min-width: 0;
+  max-width: 1700px;
+}
+
+.topline {
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.eyebrow {
+  letter-spacing: 1.4px;
+  font-size: 11px;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 4px 0 4px;
+  color: var(--ink);
+}
+
+.ttb-banner {
+  background: #fff5d9;
+  border: 1px solid #e8d49a;
+  padding: 11px 16px;
+  border-radius: 9px;
+  margin-bottom: 18px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.kpi-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 18px 20px;
+}
+
+.kpi-num {
+  font-size: 28px;
+  font-weight: 750;
+  letter-spacing: -0.5px;
+  margin: 10px 0 4px;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.kpi-num.alert {
+  color: var(--red);
+}
+
+.ttb-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-bottom: 16px;
+}
+
+.ttb-split {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 16px;
+}
+
+.listrow {
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.listrow:first-of-type {
+  border-top: 0;
+}
+
+.toolbar-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 16px 0 10px;
+}
+
+/* Modal 3 vùng công việc trên desktop */
+.task-zones-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  align-items: stretch;
+}
+
+.task-zone-box {
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  padding: 14px;
+  background: #ffffff;
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.task-zone-box.readonly {
+  background: #f8faf8;
+}
+
+.task-zone-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.stepno {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #e8f2ed;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.handoff-participants-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.handoff-card {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px;
+  background: #fbfcfa;
+}
+
+.risk-text {
+  color: var(--red);
+  font-weight: 600;
+}
+
+@media (max-width: 1100px) {
+  .task-zones-grid,
+  .handoff-participants-grid,
+  .ttb-split {
+    grid-template-columns: 1fr;
+  }
+  .task-zone-box {
+    max-height: none;
+  }
+  .kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
+  .ttb-layout {
+    display: block;
+  }
+  .ttb-sidebar {
+    height: auto;
+    position: relative;
+    padding: 14px;
+  }
+  .ttb-nav {
+    flex-direction: row;
+    overflow-x: auto;
+  }
+  .ttb-nav-btn {
+    white-space: nowrap;
+    width: auto;
+  }
+  .side-caption,
+  .side-footer {
+    display: none;
+  }
+  .ttb-main {
+    padding: 14px;
+  }
+  .kpi-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  .ttb-sidebar,
+  .toolbar-bar,
+  .ttb-banner,
+  #identity,
+  .no-print {
+    display: none !important;
+  }
+  .ttb-layout {
+    display: block;
+  }
+  .ttb-main {
+    padding: 0;
+  }
+  body {
+    background: #ffffff;
+  }
+}

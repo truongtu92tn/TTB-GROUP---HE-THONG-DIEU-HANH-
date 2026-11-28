@@ -1,0 +1,635 @@
+{
+  "tasks": [
+    {
+      "id": "KHOITAO1",
+      "title": "Chốt 5 việc ưu tiên và phân công người phụ trách",
+      "dept": "Lãnh đạo",
+      "owner": "",
+      "priority": "P1",
+      "due": "2026-11-13T08:30",
+      "expected": "Danh sách ưu tiên có thứ tự, người chủ trì và hạn",
+      "status": "pending",
+      "critical": true,
+      "weight": "",
+      "result": "",
+      "evidence": "",
+      "source": "Kế hoạch theo quy định triển khai 13/11/2026; chờ Tổng giám đốc xác nhận người phụ trách"
+    },
+    {
+      "id": "KHOITAO2",
+      "title": "Giao việc đến từng nhân viên và xác nhận hiểu việc",
+      "dept": "Hành chính Nhân sự",
+      "owner": "",
+      "priority": "P1",
+      "due": "2026-11-13T10:00",
+      "expected": "Bảng giao việc và danh sách người cần hướng dẫn lại",
+      "status": "pending",
+      "critical": true,
+      "weight": "",
+      "result": "",
+      "evidence": "",
+      "source": "Kế hoạch theo quy định triển khai 13/11/2026; chờ Tổng giám đốc xác nhận người phụ trách"
+    },
+    {
+      "id": "KHOITAO3",
+      "title": "Xác nhận số dư và nghĩa vụ tài chính 72 giờ",
+      "dept": "Ban Kế toán",
+      "owner": "",
+      "priority": "P1",
+      "due": "2026-11-13T11:30",
+      "expected": "Số dư theo pháp nhân, khoản đến hạn và căn cứ đối chiếu",
+      "status": "pending",
+      "critical": true,
+      "weight": "",
+      "result": "",
+      "evidence": "",
+      "source": "Kế hoạch theo quy định triển khai 13/11/2026; chờ Tổng giám đốc xác nhận người phụ trách"
+    },
+    {
+      "id": "KHOITAO4",
+      "title": "Lập dòng tiền 7 ngày và chỉ rõ khoảng thiếu",
+      "dept": "Ban Tài chính Đầu tư",
+      "owner": "",
+      "priority": "P1",
+      "due": "2026-11-13T11:30",
+      "expected": "Bảng từng ngày, nguồn có điều kiện, khoảng thiếu và người xử lý",
+      "status": "pending",
+      "critical": true,
+      "weight": "",
+      "result": "",
+      "evidence": "",
+      "source": "Kế hoạch theo quy định triển khai 13/11/2026; chờ Tổng giám đốc xác nhận người phụ trách"
+    },
+    {
+      "id": "KHOITAO5",
+      "title": "Chốt kết quả ngày đầu và quyết định cần Chủ tịch xử lý",
+      "dept": "Lãnh đạo",
+      "owner": "",
+      "priority": "P1",
+      "due": "2026-11-13T17:00",
+      "expected": "Báo cáo ngày với kết quả được kiểm chứng",
+      "status": "pending",
+      "critical": true,
+      "weight": "",
+      "result": "",
+      "evidence": "",
+      "source": "Kế hoạch theo quy định triển khai 13/11/2026; chờ Tổng giám đốc xác nhận người phụ trách"
+    }
+  ],
+  "handoffs": [],
+  "decisions": [],
+  "finance": [],
+  "personnel": [
+    {
+      "id": "NS001",
+      "name": "Thân Thành Thắng",
+      "dept": "Văn phòng HĐQT",
+      "position": "Trợ lý CT HĐQT",
+      "duties": "1. Công tác tổng hợp & chuẩn bị các biên bản và nghị quyết HĐQT Định kỳ / Bất thường\n2. Pháp lý & Giám sát tuân thủ: Theo dõi, phối hợp với các phòng ban về việc chuẩn bị hồ sơ của Công ty; kiểm soát tính pháp lý các văn bản trình Chủ tịch ký duyệt.\n3. Quản trị Công bố thông tin & Quan hệ Cổ đông (IR):  Tiếp nhận & Xử lý phản ánh cổ đông, Quản trị truyền thông & Khủng hoảng, Công bố thông tin định kỳ & Bất thường.  \n4. Theo dõi & Đôn đốc Nghị quyết/Quyết định của HĐQT: \n5. Thực hiện công việc Giám sát nội bộ",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "VĂN PHÒNG HĐQT"
+    },
+    {
+      "id": "NS002",
+      "name": "Nguyễn Thị Hằng Hải",
+      "dept": "Hành chính Nhân sự",
+      "position": "Chánh VP",
+      "duties": "1. Tham mưu, giúp việc Tổng Giám đốc trong công tác quản lý, chỉ đạo và điều hành các công việc hàng ngày\n2. Tổng hợp báo cáo, tham mưu xây dựng nội dung chỉ đạo, phân công công việc của Tổng Giám đốc; theo dõi, đôn đốc và tổng hợp tình hình thực hiện nhiệm vụ của các Ban/Phòng.\n3. Tham mưu, chuẩn bị các báo cáo, văn bản, tài liệu và nội dung phục vụ công tác điều hành của Tổng Giám đốc.\n4. Nghiên cứu, rà soát, tham mưu và thực hiện các công việc liên quan đến pháp lý dự án theo phân công.\n5. Phối hợp với các Ban/Phòng, đơn vị liên quan và cơ quan nhà nước có thẩm quyền để giải quyết các thủ tục, khó khăn, vướng mắc pháp lý của dự án được giao.\n6. Tham mưu soạn thảo văn bản, báo cáo, giải trình; theo dõi và đôn đốc thực hiện các thủ tục pháp lý dự án.\n7. Đầu mối làm việc với các sở, ngành,  đoàn kiểm tra, thanh tra đối với lĩnh vực được phân công\n8. Thực hiện các nhiệm vụ khác theo phân công của Tổng Giám đốc",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "ĐẢNG - HÀNH CHÍNH"
+    },
+    {
+      "id": "NS003",
+      "name": "Đặng Văn Huân",
+      "dept": "Hành chính Nhân sự",
+      "position": "Phó bí thư Đảng uỷ",
+      "duties": "1. Thực hiện các công việc thuộc công tác Đảng\n2. Phối hợp với ban quản lý dự án, pháp lý thực hiện các công việc có liên quan đến dự án tbco3: Giải phóng mặt bằng,  Các công tác liên quan đến đất đai, người dân .",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "ĐẢNG - HÀNH CHÍNH"
+    },
+    {
+      "id": "NS004",
+      "name": "Dương Thị Thu Hoài",
+      "dept": "Hành chính Nhân sự",
+      "position": "Trưởng ban",
+      "duties": "1. Văn thư & Lưu trữ: Soạn thảo, tiếp nhận, phân loại, scan hoặc trình ký công văn phát sinh\n2. Quản lý Hồ sơ, Chế độ & Phúc lợi: Xử lý hồ sơ nhân sự / hợp đồng lao động / chế độ / khám sức khỏe, …\n3. Lễ tân & Đón tiếp: Kiểm tra khu vực lễ tân và lịch phòng họp\n4. Quản lý Chuyên cần: Đối chiếu dữ liệu chấm công đầu ngày\n5. Tham mưu & Quy trình: Thực hiện nhiệm vụ tham mưu hoặc cập nhật quy trình theo kế hoạch\n6. Sự kiện/ chương trình , tiếp khách, ….\n7. Công việc phát sinh: Tổng hợp báo cáo, kế hoạch, ….",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "ĐẢNG - HÀNH CHÍNH"
+    },
+    {
+      "id": "NS005",
+      "name": "Dương Tuấn Anh",
+      "dept": "Hành chính Nhân sự",
+      "position": "Lái xe CT",
+      "duties": "1. Tiếp nhận lịch điều xe / lịch làm việc trong ngày\n2. Kiểm tra phương tiện trước khi xuất phát\n3. Thực hiện chuyến xe theo lịch được giao\n4. Theo dõi hành trình, nhiên liệu, phí cầu đường và phát sinh\n5. Báo cáo cuối ngày và cập nhật việc còn tồn",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "ĐẢNG - HÀNH CHÍNH"
+    },
+    {
+      "id": "NS006",
+      "name": "Phan Công Vũ",
+      "dept": "Hành chính Nhân sự",
+      "position": "CT công đoàn",
+      "duties": "1. Tiếp nhận lịch điều xe / lịch làm việc trong ngày\n2. Kiểm tra phương tiện trước khi xuất phát\n3. Thực hiện chuyến xe theo lịch được giao\n4. Theo dõi hành trình, nhiên liệu, phí cầu đường và phát sinh\n5. Bàn giao / đỗ xe và kiểm tra sau chuyến\n6. Tiếp nhận ý kiến, kiến nghị của đoàn viên, người lao động\n7. Phối hợp với BCH Công đoàn / HCNS về chế độ, quyền lợi người lao động\n8. Triển khai hoạt động, phong trào hoặc chăm lo đoàn viên theo kế hoạch",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "ĐẢNG - HÀNH CHÍNH"
+    },
+    {
+      "id": "NS007",
+      "name": "Nguyễn Mạnh Toàn",
+      "dept": "Hành chính Nhân sự",
+      "position": "Tổ trưởng bảo vệ",
+      "duties": "1. Quản lý Lực lượng Bảo vệ: Phân công ca trực, kiểm tra quân số, tác phong và đôn đốc nhân viên bảo vệ thực hiện nhiệm vụ.\n2. An ninh & Kiểm soát: Bảo vệ, giữ gìn an ninh trật tự văn phòng công ty và nhà xưởng; kiểm soát người và tài sản ra vào.\n3. PCCC & Sự cố: Kiểm tra hệ thống PCCC, tuần tra ban đêm; xử lý và báo cáo ngay các sự cố phát sinh.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "ĐẢNG - HÀNH CHÍNH"
+    },
+    {
+      "id": "NS008",
+      "name": "Lê Duy Bảy",
+      "dept": "Hành chính Nhân sự",
+      "position": "Nhân viên bảo vệ",
+      "duties": "1. Trực an ninh văn phòng/xưởngThực hiện trực an ninh tại văn phòng và nhà xưởng, đăng ký khách ra vào, sắp xếp xe gọn gàng.\n2. Chăm sóc cây cảnhTưới nước, tỉa cành, chăm sóc hệ thống cây cảnh, sân vườn trong khuôn viên công ty.\n3.Tuần tra & Niêm phongTuần tra khuôn viên ca ngày, kiểm tra hệ thống điện, cửa khóa trước khi bàn giao.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "ĐẢNG - HÀNH CHÍNH"
+    },
+    {
+      "id": "NS009",
+      "name": "Nguyễn Thị Đối",
+      "dept": "Hành chính Nhân sự",
+      "position": "Nhân viên vệ sinh",
+      "duties": "1. Vệ sinh Văn phòng: Dọn dẹp, lau chùi phòng họp, phòng Lãnh đạo, khu làm việc và WC trước giờ làm việc.\n2. Duy trì & Rác thải: Thu gom rác thải, bổ sung giấy/xà phòng tại nhà vệ sinh; duy trì vệ sinh sảnh và hành lang.\n3. Vệ sinh Khuôn viên: Quét dọn sân, hành lang chung, khuôn viên công ty sạch sẽ, ngăn nắp.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "ĐẢNG - HÀNH CHÍNH"
+    },
+    {
+      "id": "NS010",
+      "name": "Ma Thị Huế",
+      "dept": "Hành chính Nhân sự",
+      "position": "NV cấp dưỡng",
+      "duties": "1. Phối hợp Chuẩn bị Thực phẩm: Sơ chế thực phẩm, chuẩn bị gia vị, dụng cụ nấu nướng cùng ca cấp dưỡng.\n2. Nấu ăn & Chia suất: Phối hợp chế biến món ăn và chia suất ăn cho CBCNV đảm bảo công bằng, đầy đủ.\n3. Vệ sinh & Bỏ rác Bếp: Rửa dọn bát đĩa, xoong nồi, khử trùng khu vực bếp và phân loại xử lý rác thải nhà bếp.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "ĐẢNG - HÀNH CHÍNH"
+    },
+    {
+      "id": "NS011",
+      "name": "Phạm Thu Bừng",
+      "dept": "Hành chính Nhân sự",
+      "position": "NV cấp dưỡng",
+      "duties": "1. Phối hợp Chuẩn bị Thực phẩm: Sơ chế thực phẩm, chuẩn bị gia vị, dụng cụ nấu nướng cùng ca cấp dưỡng.\n2. Nấu ăn & Chia suất: Phối hợp chế biến món ăn và chia suất ăn cho CBCNV đảm bảo công bằng, đầy đủ.\n3. Vệ sinh & Bỏ rác Bếp: Rửa dọn bát đĩa, xoong nồi, khử trùng khu vực bếp và phân loại xử lý rác thải nhà bếp.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "ĐẢNG - HÀNH CHÍNH"
+    },
+    {
+      "id": "NS012",
+      "name": "Hà Thanh Xuân",
+      "dept": "Ban Kế toán",
+      "position": "KTT",
+      "duties": "1. Chịu trách nhiệm: Điều hành và kiểm soát toàn bộ hoạt động Phòng ban Kế toán.\n2. Công việc bắt buộc:\n3. Giao việc và kiểm tra tiến độ của 06 nhân sự.\n4. Kiểm soát số liệu tiền, ngân hàng, công nợ, doanh thu và chi phí.\n5. Kiểm tra báo cáo thuế, báo cáo tài chính và công tác khóa sổ.\n6. Chỉ đạo xử lý hồ sơ tồn đọng, số liệu sai lệch và hồ sơ kiểm toán.\n7. Tổng hợp báo cáo tài chính, công nợ, dòng tiền và rủi ro trình Ban lãnh đạo.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN KẾ TOÁN"
+    },
+    {
+      "id": "NS013",
+      "name": "Trần Thanh Hà",
+      "dept": "Ban Kế toán",
+      "position": "Phó ban",
+      "duties": "Phạm vi: TBCO3, Bình Minh Phát, NOXH-02….\n1. Theo dõi hồ sơ hợp đồng, nghiệm thu và thanh toán nhà thầu.\n2. Cập nhật công nợ nhà thầu, giá trị đã nghiệm thu, đã thanh toán và còn phải trả.\n3. Theo dõi vốn đối ứng, giải ngân và tiến độ thanh toán.\n4. Hoàn thiện hồ sơ bồi thường, quyết toán TBCO3 và hồ sơ dự án Bình Minh Phát.\n5. Cập nhật tiến độ từng bộ hồ sơ NOXH-02….",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN KẾ TOÁN"
+    },
+    {
+      "id": "NS014",
+      "name": "Trần Thị Quỳnh",
+      "dept": "Ban Kế toán",
+      "position": "Phó ban",
+      "duties": "1. Theo dõi doanh thu và công nợ khách hàng theo từng dự án, căn hộ.\n2. Cập nhật tiền phải thu, đã thu và còn phải thu.\n3. Theo dõi khách hàng đến hạn, quá hạn và lịch cam kết thanh toán.\n4. Kiểm tra hợp đồng, hồ sơ khách hàng và hồ sơ vay.\n5. Phối hợp ngân hàng xác nhận tiền khách hàng chuyển về.\n6. Đối chiếu công nợ chi tiết với kế toán tổng hợp.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN KẾ TOÁN"
+    },
+    {
+      "id": "NS015",
+      "name": "Lường Thị Huyền Trang",
+      "dept": "Ban Kế toán",
+      "position": "Kế toán",
+      "duties": "1. Cập nhật số dư tất cả tài khoản ngân hàng theo từng pháp nhân.\n2. Theo dõi thu, chi, giải ngân và các khoản vay.\n3. Lập lịch trả nợ gốc, lãi vay và nghĩa vụ ngân hàng.\n4. Đối chiếu sao kê ngân hàng với sổ kế toán.\n5. Tổng hợp dữ liệu, tính lương và chuẩn bị hồ sơ thanh toán lương.\n6. Theo dõi hồ sơ bảo hiểm và các khoản liên quan tiền lương.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN KẾ TOÁN"
+    },
+    {
+      "id": "NS016",
+      "name": "Mạc Thị Minh Tâm",
+      "dept": "Ban Kế toán",
+      "position": "Kế toán",
+      "duties": "1. Kiểm tra và hạch toán chứng từ theo từng pháp nhân.\n2. Theo dõi doanh thu, chi phí, tài sản và công nợ.\n3. Đối chiếu sổ chi tiết với sổ cái.\n4. Lập và nộp hồ sơ khai thuế đúng thời hạn.\n5. Kiểm tra hóa đơn, chứng từ và các bút toán điều chỉnh.\n6. Chuẩn bị hồ sơ giải trình thuế, kiểm tra và quyết toán.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN KẾ TOÁN"
+    },
+    {
+      "id": "NS017",
+      "name": "Thân Thị Thu Thủy",
+      "dept": "Ban Kế toán",
+      "position": "Thủ quỹ",
+      "duties": "1. Công việc bắt buộc:\n2. Thực hiện thu, chi tiền mặt theo chứng từ và phê duyệt hợp lệ.\n3. Kiểm đếm tiền thực tế khi thu, chi.\n4. Cập nhật sổ quỹ ngay trong ngày.\n5. Đối chiếu tiền mặt thực tế với sổ quỹ cuối ngày.\n6. Bảo quản tiền và chứng từ.\n7. Báo cáo ngay nếu có thừa, thiếu quỹ hoặc chứng từ bất thường.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN KẾ TOÁN"
+    },
+    {
+      "id": "NS018",
+      "name": "Trần Thị Tuyết",
+      "dept": "Ban Kế toán",
+      "position": "Kế toán",
+      "duties": "1. Phạm vi: CT2, CT2A, CT3, Công ty Đất Vượng và Tân Đại Việt.\n2. Công việc bắt buộc:\n3. Tập hợp chi phí theo từng dự án, hạng mục và nhà thầu.\n4. Kiểm tra hợp đồng, nghiệm thu, hóa đơn và hồ sơ chi phí.\n5. Theo dõi chi phí thực tế so với dự toán.\n6. Theo dõi tạm ứng, thanh toán và công nợ nhà thầu trong phạm vi phụ trách.\n7. Kiểm soát chi phí dở dang, chi phí thiếu chứng từ và chi phí bất thường.\n8. Đối chiếu số liệu với kế toán công trình, ngân hàng và kế toán tổng hợp.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN KẾ TOÁN"
+    },
+    {
+      "id": "NS019",
+      "name": "Đào Thị Thanh Hiền",
+      "dept": "Ban Kế toán",
+      "position": "Kế toán trưởng AMA",
+      "duties": "1. Chứng từ và hạch toán: Tiếp nhận, kiểm tra, phân loại và hạch toán chứng từ phát sinh; xác định đúng kỳ và tài khoản, các hồ sơ biên bản kèm theo.\n2. Ngân hàng và dòng tiền: Cập nhật thu chi, thanh toán ngân hàng.\n3. Công trình xây dựng\n4. Doanh thu bán hàng\n5. Công nợ phải thu/phải trả\n6. Hoá đơn chứng từ và kê khai thuế\n7. Tiền lương và nghĩa vụ với người lao động\n8. Kho, tài sản và chi phí\n9. Đối chiếu, báo cáo và khóa sổ\n10. Kiểm soát, lưu trữ và cảnh báo",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN KẾ TOÁN"
+    },
+    {
+      "id": "NS020",
+      "name": "Dương Thanh Xuân",
+      "dept": "Ban Tài chính Đầu tư",
+      "position": "Phụ trách TCĐT",
+      "duties": "1. Chịu trách nhiệm về chất lượng kế hoạch tài chính và phương án huy động vốn do Ban tham mưu.\n2. Chủ trì lập kế hoạch dòng tiền, kiểm soát doanh thu cần đạt và đề xuất phương án xử lý thiếu hụt dòng tiền.\n3. Làm việc với ngân hàng, đối tác hợp tác đầu tư và các bên cung cấp vốn.\n4. Kiểm soát các chỉ tiêu hiệu quả tài chính, ngân sách và tiến độ thu tiền; trình cấp có thẩm quyền phê duyệt nội dung vượt thẩm quyền.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN TÀI CHÍNH - ĐẦU TƯ"
+    },
+    {
+      "id": "NS021",
+      "name": "Lương Thùy Linh",
+      "dept": "Ban Tài chính Đầu tư",
+      "position": "NV TCĐT",
+      "duties": "1. Tổng hợp dữ liệu tài chính từ công ty mẹ và các ban quản lý dự án.\n2. Theo dõi khoản phải chi, lịch trả nợ, số liệu bán hàng, giải ngân và chi phí đầu tư.\n3. Lập bảng tổng hợp các khoản phải chi, báo cáo khoản chi cấp bách và các khoản có nguy cơ chậm thanh toán.\n4. Cập nhật mô hình tài chính, lập báo cáo định kỳ và đối chiếu số liệu với phòng kế toán.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN TÀI CHÍNH - ĐẦU TƯ"
+    },
+    {
+      "id": "NS022",
+      "name": "Trần Văn Vũ",
+      "dept": "Ban QLDA",
+      "position": "Phó TGĐ dự án/ Trưởng ban",
+      "duties": "1. Chịu trách nhiệm toàn diện trước chủ đầu tư/cơ quan có thẩm quyền và trước pháp luật về hoạt động của Ban và công tác quản lý, thực hiện dự án được giao.\n2. Tổ chức điều hành chung toàn bộ hoạt động của Ban; phân công, kiểm tra và đôn đốc các thành viên thực hiện nhiệm vụ.\n3. Tổ chức lập, thẩm định, phê duyệt hoặc trình cấp có thẩm quyền phê duyệt các nội dung của dự án theo quy định.\n4. Chỉ đạo công tác lựa chọn nhà thầu; ký kết, quản lý và tổ chức thực hiện hợp đồng theo thẩm quyền.\n5. Chỉ đạo quản lý tiến độ, chất lượng, khối lượng, chi phí, an toàn lao động, môi trường và các nội dung khác của dự án.\n6. Xem xét, quyết định hoặc trình Ban Lãnh đạo xử lý các vấn đề phát sinh trong quá trình thực hiện dự án.\n7. Chỉ đạo công tác nghiệm thu, bàn giao, bảo hành, thanh toán và quyết toán dự án.\n8. Thực hiện các nhiệm vụ khác theo quyết định, quy chế hoạt động theo quy định.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN QUẢN LÝ DỰ ÁN"
+    },
+    {
+      "id": "NS023",
+      "name": "Nguyễn Khánh Hoà",
+      "dept": "Ban QLDA",
+      "position": "Phó ban",
+      "duties": "1. Tham mưu, điều hành: Giúp Trưởng ban quản lý, điều hành và kiểm soát tình hình thực hiện các dự án theo nhiệm vụ được phân công.\n2. Lập hồ sơ mời thầu, tổ chức chọn nhà thầu;\n3. Chuẩn bị các Hồ sơ thiết kế, dự toán, tổng hợp dự toán xây dựng công trình để HĐQT/TGĐ tổ chức thẩm định, phê duyệt theo quy định;\n4. Thực hiện các thủ tục về giải phóng mặt bằng, giao nhận đất, xin cấp giấy phép xây dựng, chuẩn bị mặt bằng xây dựng và các công việc khác phục vụ cho việc xây dựng công trình;\n5. Phối hợp Ban tài chính kế toán thực hiện nghiệm thu, thanh toán, quyết toán hợp đồng đã ký kết. Thực hiện thanh toán giai đoạn hoàn thành và tổng quyết toán vốn đầu tư xây dựng công trình đã hoàn thành và trình cấp có thẩm quyền phê duyệt;\n6. Quản lý khối lượng, chất lượng, tiến độ, chi phí xây dựng, an toàn và vệ sinh môi trường của công trình xây dựng;\n7. Kiểm tra, đôn đốc nhân sự: Phân công, theo dõi và kiểm tra kết quả thực hiện nhiệm vụ của cán bộ thuộc phạm vi phụ trách; kịp thời báo cáo Trưởng ban các vấn đề phát sinh.\n8. Thực hiện nhiệm vụ khác: Thực hiện các nhiệm vụ theo phân công hoặc ủy quyền của Trưởng ban/ Ban Lãnh đạo.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN QUẢN LÝ DỰ ÁN"
+    },
+    {
+      "id": "NS024",
+      "name": "Trần Văn Chiến",
+      "dept": "Ban QLDA",
+      "position": "Nhân viên KT",
+      "duties": "1. Lập hồ sơ mời thầu, tổ chức chọn nhà thầu liên quan Công trình TBCO; TBCO3 - Toà A6;\n2. Chuẩn bị các Hồ sơ thiết kế, dự toán, tổng hợp dự toán xây dựng liên quan công trình TBCO; TBCO3 - Toà A6 để HĐQT/TGĐ tổ chức thẩm định, phê duyệt theo quy định;\n3. Thực hiện các thủ tục về giải phóng mặt bằng, giao nhận đất, xin cấp giấy phép xây dựng, chuẩn bị mặt bằng xây dựng và các công việc khác phục vụ cho việc xây dựng liên quan công trình TBCO3 – toà A6;\n4. Phối hợp Ban tài chính kế toán thực hiện nghiệm thu, thanh toán, quyết toán hợp đồng đã ký kết Công trình TBCO; TBCO3 - Toà A6. Thực hiện thanh toán giai đoạn hoàn thành và tổng quyết toán vốn đầu tư xây dựng công trình đã hoàn thành và trình cấp có thẩm quyền phê duyệt;\n5. Quản lý khối lượng, chất lượng, tiến độ, chi phí xây dựng, an toàn và vệ sinh môi trường; hồ sơ kỹ thuật của công trình xây dựng Công trình TBCO; TBCO3 - Toà A6;\n6. Phối hợp xử lý kỹ thuật: Tiếp nhận, tổng hợp các vướng mắc trong quá trình thi công; phối hợp với các bộ phận liên quan đề xuất phương án xử lý Công trình TBCO; TBCO3 - Toà A6.\n7. Theo dõi kế hoạch công việc: Cập nhật kế hoạch triển khai, đôn đốc các đơn vị thực hiện nhiệm vụ và báo cáo các công việc chậm tiến độ Công trình TBCO; TBCO3 - Toà A6.\n8. Phối hợp các bộ phận: Phối hợp tư vấn giám sát, nhà thầu và các phòng ban liên quan để giải quyết công việc Công trình TBCO; TBCO3 - Toà A6.\n9. Thực hiện các công việc khác theo phân công của lãnh đạo Ban.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN QUẢN LÝ DỰ ÁN"
+    },
+    {
+      "id": "NS025",
+      "name": "Phạm Mạnh Cường",
+      "dept": "Ban QLDA",
+      "position": "Nhân viên KT",
+      "duties": "1. Lập hồ sơ mời thầu, tổ chức chọn nhà thầu liên quan Công trình CT3; Nhà máy chè Đại Từ;\n2. Chuẩn bị các Hồ sơ thiết kế, dự toán, tổng hợp dự toán xây dựng liên quan Công trình CT3; Nhà máy chè Đại Từ để HĐQT/TGĐ tổ chức thẩm định, phê duyệt theo quy định;\n3. Thực hiện các thủ tục về giải phóng mặt bằng, giao nhận đất, xin cấp giấy phép xây dựng, chuẩn bị mặt bằng xây dựng và các công việc khác phục vụ cho việc xây dựng liên quan công trình (nếu có);\n4. Phối hợp Ban tài chính kế toán thực hiện nghiệm thu, thanh toán, quyết toán hợp đồng đã ký kết Công trình CT3; Nhà máy chè Đại Từ. Thực hiện thanh toán giai đoạn hoàn thành và tổng quyết toán vốn đầu tư xây dựng công trình đã hoàn thành và trình cấp có thẩm quyền phê duyệt;\n5. Quản lý khối lượng, chất lượng, tiến độ, chi phí xây dựng, an toàn và vệ sinh môi trường; hồ sơ kỹ thuật của công trình xây dựng Công trình CT3; Nhà máy chè Đại Từ;\n6. Phối hợp xử lý kỹ thuật: Tiếp nhận, tổng hợp các vướng mắc trong quá trình thi công; phối hợp với các bộ phận liên quan đề xuất phương án xử lý Công trình CT3; Nhà máy chè Đại Từ.\n7. Theo dõi kế hoạch công việc: Cập nhật kế hoạch triển khai, đôn đốc các đơn vị thực hiện nhiệm vụ và báo cáo các công việc chậm tiến độ Công trình CT3; Nhà máy chè Đại Từ.\n8. Phối hợp các bộ phận: Phối hợp với BCH, tư vấn giám sát, nhà thầu và các phòng ban liên quan để giải quyết công việc Công trình CT3; Nhà máy chè Đại Từ.\n9. Thực hiện các công việc khác theo phân công của lãnh đạo Ban.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN QUẢN LÝ DỰ ÁN"
+    },
+    {
+      "id": "NS026",
+      "name": "Nguyễn Thị Thuỳ Duyên",
+      "dept": "Ban QLDA",
+      "position": "Nhân viên",
+      "duties": "1. Quản lý hồ sơ, tài liệu của Ban.\n2. Thực hiện công văn và thủ tục hành chính trên cổng Dịch vụ công, cung cấp hồ sơ pháp lý, hồ sơ khác có liên quan cho các Ban + nhà thầu khi có yêu cầu.\n3. Lập, kiểm tra hồ sơ thanh toán, quyết toán khối lượng hoàn thành của nhà thầu các công trình theo giao việc Trưởng/ phó ban, đảm bảo đầy đủ hồ sơ bàn giao Ban tài chính và kế toán.\n4. Theo dõi, nhắc nhở tiến độ công việc của các thành viên.\n5. Tổng hợp báo cáo: Tổng hợp số liệu, lập báo cáo định kỳ về tiến độ, khối lượng thực hiện, chất lượng công trình. Phối hợp với các Ban Điều hành dự án các công trình tổng hợp, báo cáo và đánh giá tiến độ, kế hoạch định kỳ.\n6. Quản lý hồ sơ chất lượng: Phối hợp Ban điều hành các dự án theo dõi việc lập, bổ sung và hoàn thiện hồ sơ quản lý chất lượng công trình CT3, BMP, TBCO3, CT2A theo quy định và yêu cầu của dự án.\n7. Phối hợp các bộ phận: Phối hợp với Ban Điều hành dự án, tư vấn giám sát, nhà thầu và các phòng ban liên quan để giải quyết công việc thuộc lĩnh vực phụ trách.\n8. Thực hiện các công việc khác theo phân công của lãnh đạo Ban.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN QUẢN LÝ DỰ ÁN"
+    },
+    {
+      "id": "NS027",
+      "name": "Thân Dương Bình",
+      "dept": "Ban QLDA",
+      "position": "Cán bộ kỹ thuật",
+      "duties": "1. Giám sát thực hiện hợp đồng; \n2. Giám sát thi công xây dựng; \n3. Quản lý và kiểm tra khối lượng, chất lượng, tiến độ, chi phí xây dựng, an toàn lao động và vệ sinh môi trường; \n4. Tổ chức bàn giao mặt bằng thi công, nghiệm thu, giám định chất lượng, bàn giao công trình;\n5. Theo dõi, kiểm tra hồ sơ thanh toán, quyết toán giá trị khối lượng hoàn thành cho nhà thầu thi công;\n6. Tiếp nhận, nghiên cứu trả lời các thắc mắc, kiến nghị, đề nghị của các nhà thầu thi công xây dựng;\n7. Thực hiện các công việc liên quan đến điều chỉnh, thay đổi thiết kế đảm bảo công việc thông suốt cho các đơn vị thi công;\n8. Giải quyết các vướng mắc trong quá trình thi công xây dựng trên công trường giữa các đơn vị thi công;\n9. Kết hợp với lãnh đạo giám sát việc thực hiện các công việc của các thành viên khác trong Ban điều hành dự án;",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN QUẢN LÝ DỰ ÁN"
+    },
+    {
+      "id": "NS028",
+      "name": "Tống Thị Thu Hoàn",
+      "dept": "Ban Kinh doanh",
+      "position": "Trưởng ban",
+      "duties": "1. Phụ trách chung, chịu trách nhiệm trước Ban Lãnh đạo về tổ chức, điều hành và hiệu quả hoạt động của Ban Kinh doanh.\n2. Xây dựng kế hoạch hoạt động của Ban theo từng dự án, từng giai đoạn; giao chỉ tiêu, phân công nhân sự, theo dõi và đánh giá kết quả thực hiện.\n3. Chủ trì nghiên cứu, khảo sát thị trường; tham mưu concept sản phẩm, chiến lược và kế hoạch kinh doanh, kế hoạch marketing – truyền thông, chính sách bán hàng, phương án giá bán và đánh giá hiệu quả dự án.\n4. Quản lý tổng thể bảng hàng, tình trạng sản phẩm, tiến độ giao dịch; kiểm soát việc booking, mở bán, ký kết, thu tiền và các mốc triển khai kinh doanh theo kế hoạch được phê duyệt.\n5. Quản lý, phát triển và làm việc với các đơn vị/đối tác phân phối, ngân hàng và cơ quan nhà nước đối với các vấn đề thuộc phạm vi kinh doanh và sau bán hàng.\n6. Giám sát kết quả bán hàng, doanh thu, công nợ và tiến độ thu hồi công nợ; phân tích nguyên nhân, đề xuất giải pháp điều chỉnh hoạt động kinh doanh khi cần thiết.\n7. Chủ trì kiểm soát các hồ sơ khách hàng, văn bản trình ký, đề xuất và các biểu mẫu nghiệp vụ; tổ chức xây dựng, chuẩn hóa quy trình, quy chế, KPI và tiêu chí đánh giá hiệu quả công việc của Ban.\n8. Chỉ đạo xây dựng và giám sát kế hoạch chăm sóc khách hàng, bàn giao căn hộ, cấp Giấy chứng nhận; phân công đầu mối, kiểm tra tiến độ và xử lý các vướng mắc vượt thẩm quyền của nhân sự phụ trách.\n9. Theo dõi tiến độ đầu tư, thi công và các điều kiện pháp lý có ảnh hưởng đến kinh doanh; đánh giá tác động, báo cáo Ban Lãnh đạo và đề xuất phương án xử lý.\n10. Điều phối phối hợp với Ban Kế toán, Ban QLDA, Ban Tài chính/Đầu tư và các đơn vị liên quan; tổng hợp báo cáo định kỳ, đột xuất trình Ban Lãnh đạo.\n11. Thực hiện các nhiệm vụ khác theo phân công của Ban Lãnh đạo.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN KINH DOANH"
+    },
+    {
+      "id": "NS029",
+      "name": "Nông Thị Lệ",
+      "dept": "Ban Kinh doanh",
+      "position": "Phó ban",
+      "duties": "1. Trực tiếp quản lý, điều hành hoạt động kinh doanh tại các dự án được Trưởng Ban phân công; chịu trách nhiệm về tiến độ và hiệu quả thực hiện trong phạm vi phụ trách.\n2. Tổ chức triển khai kế hoạch kinh doanh tại dự án; quản lý nhân sự và hệ thống bán hàng tại dự án, theo dõi việc thực hiện chỉ tiêu và kỷ luật báo cáo.\n3. Khảo sát thực tế, cập nhật tình hình thị trường; tham mưu concept sản phẩm, giá bán, chính sách bán hàng, kế hoạch kinh doanh và marketing – truyền thông của dự án.\n4. Quản lý bảng hàng, theo dõi tình trạng sản phẩm và tiến độ giao dịch; phối hợp đối tác phân phối, ngân hàng và các bên liên quan để xử lý công việc phát sinh.\n5. Theo dõi, phân tích kết quả bán hàng, doanh thu và công nợ; đôn đốc thu hồi công nợ, đề xuất giải pháp thúc đẩy bán hàng và báo cáo kịp thời các khó khăn, rủi ro.\n6. Theo dõi tiến độ dự án, đánh giá ảnh hưởng của tiến độ thi công, pháp lý và điều kiện bàn giao đến hoạt động kinh doanh; báo cáo Trưởng Ban và đề xuất phương án xử lý.\n7. Kiểm tra, kiểm soát hồ sơ khách hàng, hồ sơ trình ký, đề xuất và hồ sơ giải ngân thuộc dự án; phối hợp các bộ phận để bảo đảm hồ sơ được xử lý đúng tiến độ.\n8. Phối hợp chỉ đạo công tác sau bán hàng, bàn giao tòa nhà cho Ban quản trị; tham mưu phương án giải quyết các vấn đề phát sinh tại dự án.\n9. Thay mặt Trưởng Ban điều phối các công việc được ủy quyền; định kỳ tổng hợp kết quả, tồn tại, kế hoạch tiếp theo và báo cáo Trưởng Ban.\n10. Thực hiện các nhiệm vụ khác theo phân công của Ban Lãnh đạo và Trưởng Ban.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN KINH DOANH"
+    },
+    {
+      "id": "NS030",
+      "name": "Đặng Thị Nguyệt Anh",
+      "dept": "Ban Kinh doanh",
+      "position": "Nhân viên",
+      "duties": "1. Đầu mối nghiệp vụ hồ sơ giao dịch, kiểm soát tính đầy đủ và hợp lệ của hồ sơ khách hàng; phối hợp theo dõi doanh thu, công nợ và giải ngân tại dự án Bắc Ninh.\n2. Tiếp nhận, rà soát và kiểm tra hồ sơ khách hàng liên quan đến mua bán, chuyển nhượng, thế chấp, bàn giao và cấp Giấy chứng nhận; lập danh mục hồ sơ còn thiếu và hướng dẫn bổ sung.\n3. Soạn thảo, kiểm tra và hoàn thiện hợp đồng, phụ lục, biên bản, thông báo và văn bản giao dịch theo biểu mẫu, quy trình được Công ty ban hành; kịp thời báo cáo các nội dung có dấu hiệu chưa phù hợp hoặc vượt thẩm quyền.\n4. Theo dõi trạng thái xử lý hồ sơ từ khi tiếp nhận đến khi hoàn tất; cập nhật dữ liệu, lưu trữ bản giấy/bản điện tử và bảo đảm khả năng tra cứu.\n5. Phối hợp Ban Kế toán thống kê, đối chiếu doanh thu, công nợ và tình trạng thanh toán; phối hợp đôn đốc, thu hồi công nợ tại các dự án Bắc Ninh.\n6. Phụ trách theo dõi và phối hợp thực hiện công tác giải ngân căn hộ dự án CT2A; lập danh sách hồ sơ, theo dõi tiến độ ngân hàng và các điều kiện còn thiếu.\n7. Định kỳ tổng hợp số lượng hồ sơ đã tiếp nhận, đã hoàn thành, đang xử lý, hồ sơ tồn đọng và nguyên nhân; báo cáo Trưởng/Phó Ban.\n8. Đề xuất cải tiến biểu mẫu, quy trình kiểm soát hồ sơ; phối hợp các bộ phận liên quan và thực hiện nhiệm vụ khác theo phân công.\n9. Thực hiện các nhiệm vụ khác theo phân công của Ban Lãnh đạo và Trưởng/phó Ban.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN KINH DOANH"
+    },
+    {
+      "id": "NS031",
+      "name": "Ngọc Anh Sơn",
+      "dept": "Ban Kinh doanh",
+      "position": "Nhân viên",
+      "duties": "1. Đầu mối chính triển khai công tác cấp Giấy chứng nhận tại các tòa nhà/dự án khi đủ điều kiện; phối hợp theo dõi công nợ tại dự án Thái Nguyên.\n2. Xây dựng và cập nhật kế hoạch cấp Giấy chứng nhận theo từng dự án, tòa nhà và nhóm khách hàng; xác định điều kiện, thành phần hồ sơ, tiến độ và đầu mối xử lý.\n3. Chủ trì hướng dẫn, tiếp nhận, kiểm tra và hoàn thiện hồ sơ đề nghị cấp Giấy chứng nhận; lập danh sách hồ sơ đủ điều kiện, chưa đủ điều kiện và hồ sơ cần khách hàng bổ sung.\n4. Phối hợp với cơ quan nhà nước có thẩm quyền và các bộ phận liên quan trong quá trình xử lý hồ sơ; theo dõi tiến độ, tiếp nhận kết quả và tổ chức bàn giao Giấy chứng nhận cho khách hàng theo quy trình.\n5. Quản lý dữ liệu cấp Giấy chứng nhận theo từng căn hộ/khách hàng; cập nhật tình trạng, nguyên nhân chậm và kế hoạch xử lý; bảo đảm hồ sơ được lưu trữ đầy đủ, bảo mật.\n6. Phối hợp Ban Kế toán thống kê, đối chiếu doanh thu, công nợ; phối hợp đôn đốc thu hồi công nợ tại các dự án Thái Nguyên theo phân công.\n7. Phụ trách công tác giải ngân căn hộ tại tòa CT3; theo dõi danh sách khách hàng, hồ sơ ngân hàng, điều kiện giải ngân và kết quả thực hiện.\n8. Định kỳ báo cáo Trưởng/Phó Ban về tiến độ cấp Giấy chứng nhận, giải ngân CT3, tình hình công nợ và các vướng mắc cần tháo gỡ.\n9. Đề xuất giải pháp rút ngắn thời gian xử lý hồ sơ, nâng cao chất lượng phục vụ khách hàng; phối hợp các bộ phận liên quan và thực hiện nhiệm vụ khác theo phân công.\n10. Thực hiện các nhiệm vụ khác theo phân công của Ban Lãnh đạo và Trưởng/phó Ban.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN KINH DOANH"
+    },
+    {
+      "id": "NS032",
+      "name": "Nguyễn Thị Nhật Lệ",
+      "dept": "Ban Kinh doanh",
+      "position": "Nhân viên",
+      "duties": "1. Đầu mối chuyên môn của Ban Kinh doanh đối với các công việc sau bán hàng, quản lý vận hành giai đoạn đầu và phối hợp xử lý các vấn đề liên quan đến tòa nhà.\n2. Theo dõi, hỗ trợ hoàn thiện hồ sơ bán hàng tại các dự án khi được phân công; phối hợp với nhân sự phụ trách hồ sơ để bảo đảm thông tin khách hàng thống nhất.\n3.Chủ trì tham mưu và triển khai các công việc liên quan đến chung cư; xây dựng kế hoạch, hồ sơ và lộ trình thành lập Ban quản trị các tòa nhà giai đoạn đầu.\n4. Tổ chức công tác chuẩn bị, phối hợp và thực hiện bàn giao tòa nhà cho Ban quản trị sau khi được thành lập; lập danh mục hồ sơ, tài liệu, hạng mục và kế hoạch bàn giao.\n5. Tìm kiếm, đề xuất kế hoạch lựa chọn đơn vị cung cấp dịch vụ cho chung cư; chuẩn bị thông báo mời thầu, tiếp nhận và kiểm tra hồ sơ năng lực theo phân công.\n6. Theo dõi công tác bảo hành tòa nhà trong thời hạn bảo hành; tiếp nhận thông tin, phân loại tồn tại, phối hợp Ban QLDA, nhà thầu, đơn vị quản lý vận hành và Ban quản trị để đôn đốc xử lý.\n7.Giám sát, nhắc việc và phối hợp với Ban quản trị, đơn vị quản lý vận hành trong các công việc thuộc trách nhiệm của Chủ đầu tư tại tòa nhà.\n8. Lập và trình đề xuất thanh toán đối với các hạng mục dịch vụ, bảo trì, bảo dưỡng và các công việc hoàn thiện phục vụ bàn giao tòa nhà; bảo đảm hồ sơ có xác nhận, nghiệm thu và căn cứ thanh toán theo quy định.\n9. Trực tiếp tư vấn, hỗ trợ, sắp xếp lịch họp và làm việc với Ban quản trị; ghi nhận ý kiến, kiến nghị của cư dân, Ban quản trị và đơn vị dịch vụ; tổng hợp, đề xuất hướng xử lý trình Trưởng/Phó Ban.\n10. Soạn thảo văn bản, công văn, thông báo liên quan đến công tác sau bán hàng gửi Ban quản trị, đơn vị dịch vụ và nhà thầu theo chỉ đạo, thẩm quyền.\n11. Phối hợp khai thác tài sản, mặt bằng kinh doanh của Công ty; báo cáo đề xuất phương án khai thác và tình hình thực hiện.\n12. Thực hiện báo cáo định kỳ/đột xuất về tình trạng tòa nhà, bảo hành, bàn giao Ban quản trị, các vấn đề tồn đọng và kiến nghị xử lý.\n13. Thực hiện các nhiệm vụ khác theo phân công của Ban Lãnh đạo; phối hợp triển khai các hoạt động kinh doanh, chăm sóc khách hàng và các công việc khác của Ban Kinh doanh theo phân công của Trưởng/Phó.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN KINH DOANH"
+    },
+    {
+      "id": "NS033",
+      "name": "Nguyễn Đức Hải",
+      "dept": "Ban Kinh doanh",
+      "position": "Nhân viên",
+      "duties": "1. Thực hiện các công việc hồ sơ bán hàng, hỗ trợ khách hàng và nhiệm vụ lái xe theo điều động; bảo đảm không để chồng chéo hoặc ảnh hưởng tiến độ công việc được giao.\n2. Thực hiện các công việc liên quan đến hồ sơ bán hàng, hồ sơ bàn giao, hồ sơ cấp Giấy chứng nhận và các hồ sơ khác khi được Trưởng/Phó Ban phân công.\n3. Hỗ trợ tiếp xúc khách hàng, hướng dẫn và thực hiện thủ tục hồ sơ tại dự án theo kế hoạch; phối hợp bàn giao, tiếp nhận hồ sơ và cập nhật tình trạng xử lý.\n4. Kiểm tra thành phần hồ sơ theo danh mục được hướng dẫn; bảo quản, chuyển giao hồ sơ đúng đầu mối và có xác nhận bàn giao.\n5. Phối hợp với Ban Hành chính thực hiện nhiệm vụ lái xe phục vụ Ban Lãnh đạo khi được điều động; tuân thủ lịch công tác, quy định an toàn và quản lý phương tiện của Công ty.\n6. Thực hiện nhiệm vụ hỗ trợ Trợ lý Phó Tổng Giám đốc Tài chính theo phân công; chủ động thông tin cho Trưởng/Phó Ban khi lịch công tác ảnh hưởng đến tiến độ nhiệm vụ chuyên môn.\n7. Báo cáo kết quả, khó khăn và các hồ sơ cần xin ý kiến; đề xuất sáng kiến cải thiện chất lượng công việc.\n8. Thực hiện các nhiệm vụ khác theo phân công của Ban Lãnh đạo và Trưởng/phó Ban.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN KINH DOANH"
+    },
+    {
+      "id": "NS034",
+      "name": "Phan Thị Dịu",
+      "dept": "Ban Kinh doanh",
+      "position": "Nhân viên",
+      "duties": "1. Đầu mối trực tiếp tại Văn phòng dự án Bắc Ninh, thực hiện hỗ trợ khách hàng, tiếp nhận hồ sơ và phối hợp xử lý các giao dịch tại dự án.\n2.Trực tiếp hướng dẫn, tiếp nhận và hỗ trợ khách hàng thực hiện các thủ tục pháp lý, thủ tục giao dịch trong quá trình mua bán và thực hiện hợp đồng.\n3. Tiếp nhận, cập nhật, phân loại và lưu trữ dữ liệu hồ sơ khách hàng; chuyển hồ sơ và thông tin đầy đủ, đúng thời hạn cho Trưởng/Phó Ban và nhân sự chuyên trách.\n4. Tiếp nhận yêu cầu, phản ánh, thắc mắc của khách hàng tại dự án; ghi nhận nội dung, phân loại mức độ, chuyển đúng đầu mối và theo dõi việc phản hồi.\n5. Phối hợp tổ chức bàn giao căn hộ/sản phẩm theo kế hoạch; chuẩn bị danh sách khách hàng, lịch bàn giao, hồ sơ và biên bản liên quan.\n6. Hỗ trợ khách hàng hoàn thiện hồ sơ phục vụ cấp Giấy chứng nhận; kiểm tra thành phần hồ sơ ban đầu và chuyển cho nhân sự phụ trách cấp Giấy chứng nhận.\n7. Thực hiện chăm sóc khách hàng theo kế hoạch vào các dịp lễ, Tết, sinh nhật, bàn giao nhà, bàn giao Giấy chứng nhận và các mốc phù hợp khác.\n8. Hỗ trợ khách hàng làm thủ tục vay vốn ngân hàng; phối hợp ngân hàng và nhân sự phụ trách giải ngân để cập nhật tiến độ.\n9. Thực hiện thu tiền khách hàng khi được giao nhiệm vụ; kiểm tra chứng từ thanh toán, lập/tiếp nhận chứng từ theo quy định và bàn giao đầy đủ cho Ban Kế toán – Thủ quỹ. Không tự ý giữ tiền hoặc xác nhận công nợ ngoài thẩm quyền.\n10. Theo dõi tình hình khách hàng, hồ sơ bán hàng và công nợ thực tế tại dự án; lập báo cáo định kỳ/đột xuất gửi Trưởng/Phó Ban.\n11. Phối hợp với Ban Kế toán, Ban QLDA, ngân hàng, đơn vị phân phối và các bộ phận liên quan để giải quyết công việc tại dự án; thực hiện nhiệm vụ khác theo phân công.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN KINH DOANH"
+    },
+    {
+      "id": "NS035",
+      "name": "Dương Văn Khiêm",
+      "dept": "Điều hành dự án Bắc Ninh",
+      "position": "Chỉ huy trưởng dự án CT2A",
+      "duties": "Dự án CT2A: 1. Phụ trách điều hành chung dự án chịu trách nhiệm trước ban Giám đốc công ty\n2. Phụ trách công tác đối ngoại, Công tác giao ban tuần với nhà thầu và TVGS;\n3. Đàm phán đơn giá thi công với các nhà thầu “đối với các công việc phát sinh)”và báo cáo ban Giám đốc công ty để thực hiện.\n4. Kiểm soát khối lượng thanh toán đến các nhà thầu\n5. Điều hành thi công chính trên công trường, điều hành chỉ đạo cán bộ trực thuộc tại dự án.\n6. Phụ trách Biện pháp thi công, Công tác kỹ thuật thi công;\n7. Công tác thanh quyết toán các hợp đồng;\n8. Quản lý công tác khối lượng thanh toán, khối lượng phát sinh.\n9. Nghiệm thu công việc, tham gia điều hành thi công;\n10. Phụ trách công tác hồ sơ vật liệu đầu vào, Hồ sơ pháp lý\n11. Theo dõi công tác thí nghiệm,\n12. Các công tác báo cáo,( nếu có).",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN ĐIỀU HÀNH DỰ ÁN TẠI BẮC NINH"
+    },
+    {
+      "id": "NS036",
+      "name": "Lưu Đức Thương",
+      "dept": "Điều hành dự án Bắc Ninh",
+      "position": "Trưởng ban Điều hành dự án CT3",
+      "duties": "Dự án CT3: 1. Phụ trách điều hành chung dự án chịu trách nhiệm trước ban Giám đốc công ty\n2. Phụ trách công tác đối ngoại, Công tác giao ban tuần với nhà thầu và TVGS;\n3. Đàm phán đơn giá thi công với các nhà thầu “đối với các công việc phát sinh)”và báo cáo Giám đốc công ty để thực hiện.\n4. Kiểm soát khối lượng thanh toán đến các nhà thầu\n5. Điều hành thi công chính trên công trường, điều hành chỉ đạo cán bộ trực thuộc tại dự án.\n6. Phụ trách chính biện pháp thi công, Công tác kỹ thuật thi công;",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN ĐIỀU HÀNH DỰ ÁN TẠI BẮC NINH"
+    },
+    {
+      "id": "NS037",
+      "name": "Dương Văn Quyết",
+      "dept": "Điều hành dự án Bắc Ninh",
+      "position": "Chỉ huy phó",
+      "duties": "Kiêm nhiệm tại hai dự án CT2A và CT3.\nDự án CT2A: 1. Phụ trách công tác an toàn, vệ sinh môi trường trên công trường.\n2. Hồ sơ an toàn lao động của dự án.\n3. Các công tác khác theo phân công của trưởng ban điều hành dự án.\nDự án CT3: 1. Phụ trách công tác an toàn lao động, vệ sinh môi trường trên công trường.\n2. Hồ sơ an toàn lao động của dự án.\n3. Theo dõi nghiệm thu các công tác ATLD trên công trường",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN ĐIỀU HÀNH DỰ ÁN TẠI BẮC NINH"
+    },
+    {
+      "id": "NS038",
+      "name": "Phùng Văn Phả",
+      "dept": "Điều hành dự án Bắc Ninh",
+      "position": "CB vật tư",
+      "duties": "Kiêm nhiệm tại hai dự án CT2A và CT3.\nDự án CT2A: 1. Phụ trách công tác kiểm soát vật liệu đầu vào của dự án.\n2. Các công tác khác theo phân công của trưởng ban điều hành dự án.\nDự án CT3: 1. Phụ trách công tác kiểm soát vật liệu đầu vào của dự án.\n2. Các công tác khác theo phân công của trưởng ban điều hành dự án.\n3. Phân công công tác trên sẽ được điều chỉnh để phù hợp với từng thời điểm thi công của công trình;\n4. Ngoài các công việc được giao các cán bộ kỹ thuật phải có trách nhiệm hỗ trợ lẫn nhau để hoàn thanh các công việc chính mình được giao.\n5. Trân trọng!\n6. CÁN BỘ BĐH DỰ ÁN",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN ĐIỀU HÀNH DỰ ÁN TẠI BẮC NINH"
+    },
+    {
+      "id": "NS039",
+      "name": "Dương Văn Sơn",
+      "dept": "Điều hành dự án Bắc Ninh",
+      "position": "CB kỹ thuật",
+      "duties": "Dự án CT3: 1. Theo dõi và xử lý các bản vẽ thay đổi báo cáo trưởng ban điều hành dự án\n2. Quản lý công tác khối lượng thanh toán, khối lượng phát sinh.\n3. Nghiệm thu công việc, tham gia điều hành thi công;\n4. Phụ trách chính khối văn phòng, thay mặt điều hành công trường khi trưởng ban điều hành vắng mặt.\n5. Phụ trách công tác hồ sơ vật liệu đầu vào, Hồ sơ pháp lý\n6. Theo dõi công tác thí nghiệm,\n7. Các công tác báo cáo,( nếu có).\n8. Các công tác khác theo phân công của trưởng ban điều hành dự án.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN ĐIỀU HÀNH DỰ ÁN TẠI BẮC NINH"
+    },
+    {
+      "id": "NS040",
+      "name": "Nguyễn Văn Hùng",
+      "dept": "Điều hành dự án Bắc Ninh",
+      "position": "CB kỹ thuật",
+      "duties": "Dự án CT2A: 1. Phụ trách công tác bảo hành toà CT1,CT1A,CT2.\n2. Các công tác khác theo phân công của trưởng ban điều hành dự án.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN ĐIỀU HÀNH DỰ ÁN TẠI BẮC NINH"
+    },
+    {
+      "id": "NS041",
+      "name": "Lê Phương Nam",
+      "dept": "Điều hành dự án Bắc Ninh",
+      "position": "NV cấp dưỡng",
+      "duties": "Kiêm nhiệm công tác hậu cần CT2A và CT3. Dự án CT2A: \n1. Phụ trách công tác dọn vệ sinh, hậu cần, nấu ăn của ban điều hành 2 dự án CT2A và CT3.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN ĐIỀU HÀNH DỰ ÁN TẠI BẮC NINH"
+    },
+    {
+      "id": "NS042",
+      "name": "Nguyễn Thanh Hưng",
+      "dept": "Điều hành dự án Bình Minh Phát",
+      "position": "CT HĐQT",
+      "duties": "Phụ trách tổng thể dự án (Chưa có bảng phân công cụ thể)",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN ĐIỀU HÀNH DỰ ÁN BÌNH MINH PHÁT"
+    },
+    {
+      "id": "NS043",
+      "name": "Vũ Văn Tình",
+      "dept": "Điều hành dự án Bình Minh Phát",
+      "position": "GĐ",
+      "duties": "1. Chịu trách nhiệm pháp lý Công ty; thực hiện công việc theo chỉ đạo cấp trên.\n2. Cập nhật thông tin pháp lý, điều chỉnh dự án, chủ trương đầu tư, thủ tục đất đai và nội dung liên quan.\n3. Kiểm tra, đánh giá công việc của các cá nhân Ban điều hành; nhắc việc thủ kho, bảo vệ và bộ phận vệ sinh.\n4. Quản lý, đề xuất phương án chăm sóc cây xanh, cảnh quan khu vực công cộng; chỉ đạo vệ sinh môi trường, đường và vỉa hè.\n5. Phối hợp bộ phận kỹ thuật đánh giá tiến độ, mức độ hoàn thành của nhà thầu; kiểm tra công tác giám sát an toàn lao động.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN ĐIỀU HÀNH DỰ ÁN BÌNH MINH PHÁT"
+    },
+    {
+      "id": "NS044",
+      "name": "Vũ Bá Đông",
+      "dept": "Điều hành dự án Bình Minh Phát",
+      "position": "Phó ban điều hành dự án BMP",
+      "duties": "1. Giám sát thực hiện hợp đồng, thi công xây dựng; quản lý khối lượng, chất lượng, tiến độ, chi phí, an toàn lao động và vệ sinh môi trường.\n2. Tổ chức bàn giao mặt bằng, nghiệm thu, giám định chất lượng, bàn giao công trình.\n3. Theo dõi, kiểm tra hồ sơ thanh toán, quyết toán khối lượng hoàn thành của nhà thầu.\n4. Tiếp nhận, nghiên cứu, trả lời kiến nghị của nhà thầu; xử lý thay đổi thiết kế và vướng mắc thi công.\n5. Phối hợp lãnh đạo giám sát, phân công nhiệm vụ thành viên Ban điều hành.\n6. Tham mưu công tác cảnh quan, vệ sinh môi trường, chiếu sáng công cộng.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN ĐIỀU HÀNH DỰ ÁN BÌNH MINH PHÁT"
+    },
+    {
+      "id": "NS045",
+      "name": "Phạm Thị Thoa",
+      "dept": "Điều hành dự án Bình Minh Phát",
+      "position": "Kế toán",
+      "duties": "1. Thực hiện kế toán, tài chính của Công ty theo quy định.\n2. Theo dõi, kiểm tra hồ sơ thanh toán, tạm ứng, quyết toán hợp đồng với nhà thầu, nhà cung cấp.\n3. Theo dõi công nợ phải thu, phải trả và đôn đốc thu hồi công nợ.\n4. Quản lý, lưu trữ chứng từ, hồ sơ kế toán, hồ sơ pháp lý Công ty.\n5. Kiểm đếm số điện hàng tháng trên công trường, thông báo tiền điện cho nhà thầu.\n6. Giám sát, đánh giá công việc của Ban điều hành; nhắc nhở hoàn thành đầu việc theo chỉ đạo và thực hiện nhiệm vụ khác do lãnh đạo giao.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN ĐIỀU HÀNH DỰ ÁN BÌNH MINH PHÁT"
+    },
+    {
+      "id": "NS046",
+      "name": "Trần Phương Thanh",
+      "dept": "Điều hành dự án Bình Minh Phát",
+      "position": "Nhân viên kỹ thuật",
+      "duties": "1. Nắm thông tin, quy mô dự án; hàng ngày kiểm tra quân số nhà thầu trên công trường.\n2. Kiểm tra, giám sát chất lượng và tiến độ thi công các công tác xây, trát, chống thấm, ốp lát, sơn bả, trần thạch cao, cơ điện.\n3. Theo dõi an toàn lao động, vệ sinh lao động và vệ sinh cảnh quan, chăm sóc cây xanh, chiếu sáng công trường.\n4. Nhắc nhở, lập biên bản vi phạm nội quy, an toàn và vệ sinh môi trường; đề xuất tạm dừng thi công trường hợp mất an toàn nghiêm trọng và báo cáo lãnh đạo.\n5. Thực hiện công việc khác theo chỉ đạo trực tiếp.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN ĐIỀU HÀNH DỰ ÁN BÌNH MINH PHÁT"
+    },
+    {
+      "id": "NS047",
+      "name": "Trần Tuấn Nhật",
+      "dept": "Điều hành dự án Bình Minh Phát",
+      "position": "Nhân viên kỹ thuật",
+      "duties": "1. Hàng ngày kiểm tra quân số thợ thi công của các nhà thầu trên công trường\n2. Kiểm tra giám sát chất lượng, tiến độ công việc thực hiện trên công trường của các nhà thầu bao gồm:\n+ Công tác xây\n+ Công tác trát tường\n+ Công tác chống thấm\n+ Công tác ốp, lát\n+ Công tác sơn bả, trần thạch cao\n+ Công tác thi công hạng mục cơ điện\n+ Công tác an toàn lao động, vệ sinh lao động trên công trường\n3. Bao quát các công việc phát sinh trên công trường ngoài các hạng mục công việc thực hiện của các nhà thầu kết hợp các bộ phận xử lý: \n+ Công tác vệ sinh xung quanh khu vực \n+ Công tác chăm sóc cảnh quan cây xanh\n+ Công tác điện chiếu sáng trên công trường\n4. Thực hiện các công việc khác do lãnh đạo chỉ đạo trực tiếp",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN ĐIỀU HÀNH DỰ ÁN BÌNH MINH PHÁT"
+    },
+    {
+      "id": "NS048",
+      "name": "Phùng Văn Ninh",
+      "dept": "Điều hành dự án Bình Minh Phát",
+      "position": "CB vật tư",
+      "duties": "1. Quản lý, bảo quản, lưu trữ vật tư, vật liệu trên công trường; quản lý tài sản khu văn phòng, nhà điện thờ và tài sản Công ty.\n2. Giám sát an toàn lao động nhà thầu; hỗ trợ tổ bảo vệ; kiểm tra vệ sinh môi trường dự án.\n3. Đề xuất chăm sóc cảnh quan, phối hợp quét dọn, tưới ẩm cổng chính và đường Tích Lương.\n4. Thống kê số điện sử dụng trên công trường với kế toán.\n5. Nhắc nhở đơn vị vệ sinh, chăm sóc cây xanh; kiểm tra và lập biên bản vi phạm an toàn, vệ sinh theo phân công.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN ĐIỀU HÀNH DỰ ÁN BÌNH MINH PHÁT"
+    },
+    {
+      "id": "NS049",
+      "name": "Nguyễn Văn Tường",
+      "dept": "Điều hành dự án Bình Minh Phát",
+      "position": "Bảo vệ",
+      "duties": "Nhiệm vụ chung của Tổ Bảo vệ theo văn bản phân công (chưa phân chia nhiệm vụ cá nhân):\n1. Trực bảo vệ tại cổng chính; kiểm soát người, khách, phương tiện và vật tư ra vào công trường theo quy định.\n2. Hướng dẫn khách liên hệ bộ phận phụ trách; ghi nhận khách và báo cáo Ban chỉ huy khi cần.\n3. Kiểm soát vệ sinh khu vực cổng, tuyến đường, vị trí đỗ xe; tuần tra, kiểm tra công trường cuối ngày.\n4. Theo dõi hệ thống chiếu sáng công cộng, nhắc nhở xử lý sự cố.\n5. Thực hiện tưới ẩm đường, chăm sóc cây xanh, giữ vệ sinh khu vực văn phòng điều hành theo phân công.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN ĐIỀU HÀNH DỰ ÁN BÌNH MINH PHÁT"
+    },
+    {
+      "id": "NS050",
+      "name": "Nguyễn Mạnh Thường",
+      "dept": "Điều hành dự án Bình Minh Phát",
+      "position": "Bảo vệ",
+      "duties": "Nhiệm vụ chung của Tổ Bảo vệ theo văn bản phân công (chưa phân chia nhiệm vụ cá nhân):\n1. Trực bảo vệ tại cổng chính; kiểm soát người, khách, phương tiện và vật tư ra vào công trường theo quy định.\n2. Hướng dẫn khách liên hệ bộ phận phụ trách; ghi nhận khách và báo cáo Ban chỉ huy khi cần.\n3. Kiểm soát vệ sinh khu vực cổng, tuyến đường, vị trí đỗ xe; tuần tra, kiểm tra công trường cuối ngày.\n4. Theo dõi hệ thống chiếu sáng công cộng, nhắc nhở xử lý sự cố.\n5. Thực hiện tưới ẩm đường, chăm sóc cây xanh, giữ vệ sinh khu vực văn phòng điều hành theo phân công.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN ĐIỀU HÀNH DỰ ÁN BÌNH MINH PHÁT"
+    },
+    {
+      "id": "NS051",
+      "name": "Nguyễn Thị Chang",
+      "dept": "Điều hành dự án Bình Minh Phát",
+      "position": "NV tạp vụ",
+      "duties": "1. Vệ sinh văn phòng Ban điều hành, khu vực điện thờ.\n2. Quản lý bếp ăn văn phòng Ban điều hành, bảo đảm an toàn vệ sinh thực phẩm, tiết kiệm.\n3. Vệ sinh môi trường quanh khu vực bếp ăn.\n4. Hàng tháng ngày rằm, mùng 1 sắm sửa lễ thắp hương.\n5. Đề xuất với lãnh đạo các vấn đề liên quan đến nhiệm vụ.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN ĐIỀU HÀNH DỰ ÁN BÌNH MINH PHÁT"
+    },
+    {
+      "id": "NS052",
+      "name": "Nguyễn Thị Chuyên",
+      "dept": "Điều hành dự án Bình Minh Phát",
+      "position": "NV tạp vụ",
+      "duties": "1. Vệ sinh, quét dọn lá cây, đất cát, rác thải tại đường giao thông đã thảm asphalt, gầm cầu, vỉa hè.\n2. Vệ sinh đường bê tông lối lên căn hộ mẫu, sảnh tầng 1, cầu thang bộ tầng 1 lên tầng 2, hành lang tầng 2 và căn hộ mẫu.\n3. Hỗ trợ tạp vụ vệ sinh văn phòng, nhà bếp và nấu cơm hàng ngày.\n4. Dọn cỏ, nhổ cỏ tại khu vực trồng cây xanh tuyến 5.\n5. Đề xuất với lãnh đạo các nội dung liên quan nhiệm vụ.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "BAN ĐIỀU HÀNH DỰ ÁN BÌNH MINH PHÁT"
+    },
+    {
+      "id": "NS053",
+      "name": "Phùng Thị Nam",
+      "dept": "Văn phòng Bắc Ninh",
+      "position": "Quản lý văn phòng BN",
+      "duties": "1. Chủ động xây dựng và triển khai thực hiện các kế hoạch, giải pháp kinh doanh, quản lý các hoạt động thường xuyên của văn phòng Bắc Giang.\n2. Chủ động đề xuất, xin ý kiến tham mưu của Ban Tổng Giám đốc trong quá trình thực hiện các nhiệm vụ sản xuất, chỉ tiêu kinh doanh được giao.\n3. Thực hiện chế độ báo cáo kết quả công tác quản lý về sản xuất và hoạt động kinh doanh đối với Ban Tổng Giám đốc theo quy định của Công ty.",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "VĂN PHÒNG BẮC NINH"
+    },
+    {
+      "id": "NS054",
+      "name": "Nguyễn Giang Nam",
+      "dept": "Kinh doanh cầu lông",
+      "position": "Kinh doanh",
+      "duties": "Thực tế, 2 nhân viên kinh doanh cầu lông hoạt động gần giống đại lý phân phối độc lập: Tự chủ về thời gian và phương thức làm việc. Chủ động tìm kiếm khách hàng, tiếp cận và bán hàng. \nNhà máy cầu lông cung cấp hàng khi nhân viên có nhu cầu đặt hàng. \nNhà máy không trực tiếp quản lý lịch làm việc hay quá trình đi thị trường của nhân viên kinh doanh",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "NHÂN VIÊN KINH DOANH CẦU LÔNG"
+    },
+    {
+      "id": "NS055",
+      "name": "Phùng Văn Thiện",
+      "dept": "Kinh doanh cầu lông",
+      "position": "Kinh doanh",
+      "duties": "Thực tế, 2 nhân viên kinh doanh cầu lông hoạt động gần giống đại lý phân phối độc lập: Tự chủ về thời gian và phương thức làm việc. Chủ động tìm kiếm khách hàng, tiếp cận và bán hàng. \nNhà máy cầu lông cung cấp hàng khi nhân viên có nhu cầu đặt hàng. \nNhà máy không trực tiếp quản lý lịch làm việc hay quá trình đi thị trường của nhân viên kinh doanh",
+      "source": "Báo cáo phân công ngày 12/11/2026",
+      "confirmed": "Chờ đối chiếu danh sách và cấp quản lý",
+      "source_dept": "NHÂN VIÊN KINH DOANH CẦU LÔNG"
+    }
+  ],
+  "audit": []
+}
