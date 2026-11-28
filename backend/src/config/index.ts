@@ -24,8 +24,8 @@ function cleanBasePath(raw?: string): string {
 }
 
 export interface AppConfig {
-  port: number;
-  host?: string;
+  port: number | string;
+  host: string;
   nodeEnv: string;
   basePath: string;
   forceHttpsCookie: boolean;
@@ -71,9 +71,12 @@ export function loadConfig(): AppConfig {
     seedCandidates.find((p) => fs.existsSync(p)) ?? path.join(rootGuess, 'seed.json'),
   );
 
+  const rawPort = String(process.env.PORT || process.env.TTB_PORT || '8765').trim();
+  const port: number | string = /^\d+$/.test(rawPort) ? Number(rawPort) : rawPort;
+
   return {
-    port: Number(process.env.PORT || process.env.TTB_PORT || 8765),
-    host: process.env.TTB_HOST || undefined,
+    port,
+    host: process.env.TTB_HOST || '0.0.0.0',
     nodeEnv: process.env.NODE_ENV || 'development',
     basePath: cleanBasePath(process.env.TTB_BASE_PATH),
     forceHttpsCookie: process.env.TTB_HTTPS === '1',

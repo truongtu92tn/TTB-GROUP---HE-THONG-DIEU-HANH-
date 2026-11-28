@@ -1,9 +1,8 @@
-import fs from 'node:fs';
-import path from 'node:path';
-import { execFileSync } from 'node:child_process';
-import { fileURLToPath } from 'node:url';
+const fs = require('node:fs');
+const path = require('node:path');
+const { execFileSync } = require('node:child_process');
 
-const root = path.dirname(fileURLToPath(import.meta.url));
+const root = __dirname;
 if (path.resolve(process.cwd()) !== root) {
   process.chdir(root);
 }
@@ -19,4 +18,7 @@ if (!fs.existsSync(backendEntry) || !fs.existsSync(frontendEntry)) {
   });
 }
 
-await import('./backend/dist/server.js');
+import('./backend/dist/server.js').catch((err) => {
+  console.error('[FATAL] Không khởi động được server.js:', err);
+  process.exit(1);
+});
