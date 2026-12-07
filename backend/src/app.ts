@@ -9,6 +9,7 @@ import { randomHex } from './shared/crypto.js';
 import { createAuthRouter } from './modules/auth/authRoutes.js';
 import { createUsersAdminRouter } from './modules/users/usersRoutes.js';
 import { createReportsRouter } from './modules/reports/reportsRoutes.js';
+import { createMaintenanceMiddleware } from './shared/maintenancePage.js';
 
 export function createApp(pool: Pool, cfg: AppConfig): Express {
   const app = express();
@@ -20,6 +21,7 @@ export function createApp(pool: Pool, cfg: AppConfig): Express {
     next();
   });
   app.use(securityHeaders);
+  app.use(createMaintenanceMiddleware(cfg));
   app.use(cookieParser());
   app.use(express.json({ limit: '15mb' }));
   app.use((req, res, next) => {
@@ -33,7 +35,7 @@ export function createApp(pool: Pool, cfg: AppConfig): Express {
   const prefix = cfg.basePath || '';
 
   app.get(`${prefix}/health/live`, (_req, res) => {
-    res.json({ status: 'ok', app: 'TTB Group' });
+    res.json({ status: 'ok', app: 'TTB Group', maintenance: cfg.maintenance.enabled });
   });
 
   app.get(`${prefix}/health/ready`, async (_req, res, next) => {

@@ -2,6 +2,8 @@ import express from 'express';
 import { loadConfig } from './config/index.js';
 import { createDbPool, initDatabase } from './db/mysql.js';
 import { createApp } from './app.js';
+import { securityHeaders } from './middleware/auth.js';
+import { createMaintenanceMiddleware } from './shared/maintenancePage.js';
 
 async function bootstrap() {
   const cfg = loadConfig();
@@ -25,13 +27,18 @@ async function bootstrap() {
     await initPromise;
   };
 
-  // Khởi tạo bảng/seed ngay khi boot nhưng không chặn app.listen trên 0.0.0.0:$PORT
-  ensureDbReady().catch((err) => {
-    console.error('[DB] Không khởi tạo được MySQL lúc khởi động:', err);
-  });
+  // Khởi tạo bảng/seed ngay khi boot (bỏ qua khi đang tạm dừng bảo trì để không phụ thuộc MySQL)
+  if (!cfg.maintenance.enabled) {
+    ensureDbReady().catch((err) => {
+      console.error('[DB] Không khởi tạo được MySQL lúc khởi động:', err);
+    });
+  }
 
   const prefix = cfg.basePath || '';
   const rootApp = express();
+  rootApp.disable('x-powered-by');
+  rootApp.use(securityHeaders);
+  rootApp.use(createMaintenanceMiddleware(cfg));
 
   rootApp.get(`${prefix}/health/ready`, async (_req, res) => {
     try {
@@ -63,6 +70,9 @@ async function bootstrap() {
     console.log(
       `TTB Node.js server listening on ${typeof cfg.port === 'string' ? cfg.port : `${cfg.host}:${cfg.port}`}${cfg.basePath ? ` (base: ${cfg.basePath})` : ''}`,
     );
+    if (cfg.maintenance.enabled) {
+      console.log('[MAINTENANCE] Chế độ tạm dừng bảo trì đang BẬT (đặt TTB_MAINTENANCE=0 để mở lại hệ thống).');
+    }
   };
 
   if (typeof cfg.port === 'string') {

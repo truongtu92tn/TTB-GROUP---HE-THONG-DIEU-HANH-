@@ -23,6 +23,21 @@ function cleanBasePath(raw?: string): string {
   return withSlash.replace(/\/+$/, '');
 }
 
+function parseBoolEnv(raw: string | undefined, defaultValue: boolean): boolean {
+  if (raw === undefined || raw.trim() === '') return defaultValue;
+  const normalized = raw.trim().toLowerCase();
+  if (['0', 'false', 'off', 'no'].includes(normalized)) return false;
+  if (['1', 'true', 'on', 'yes'].includes(normalized)) return true;
+  return defaultValue;
+}
+
+export interface MaintenanceConfig {
+  enabled: boolean;
+  title: string;
+  message: string;
+  eta: string;
+}
+
 export interface AppConfig {
   port: number | string;
   host: string;
@@ -32,6 +47,7 @@ export interface AppConfig {
   dataDir: string;
   publicDir: string;
   seedPath: string;
+  maintenance: MaintenanceConfig;
   db: {
     host: string;
     port: number;
@@ -83,6 +99,16 @@ export function loadConfig(): AppConfig {
     dataDir: path.resolve(process.env.TTB_DATA_DIR || path.join(rootGuess, 'private')),
     publicDir,
     seedPath,
+    maintenance: {
+      enabled: parseBoolEnv(process.env.TTB_MAINTENANCE, true),
+      title:
+        String(process.env.TTB_MAINTENANCE_TITLE || '').trim() ||
+        'Hệ thống đang tạm dừng để bảo trì',
+      message:
+        String(process.env.TTB_MAINTENANCE_MESSAGE || '').trim() ||
+        'Hệ thống Điều Hành TTB Group hiện đang tạm dừng để bảo trì và nâng cấp nhằm phục vụ công tác điều hành ổn định hơn. Quý Anh/Chị vui lòng quay lại sau.',
+      eta: String(process.env.TTB_MAINTENANCE_ETA || '').trim(),
+    },
     db: {
       host: process.env.DB_HOST || process.env.MYSQL_HOST || '127.0.0.1',
       port: Number(process.env.DB_PORT || process.env.MYSQL_PORT || 3306),
