@@ -480,7 +480,7 @@ function startMaintenanceServer() {
 
 loadEnvFallback();
 
-if (parseBoolEnv(process.env.TTB_MAINTENANCE, true)) {
+if (parseBoolEnv(process.env.TTB_MAINTENANCE, false)) {
   startMaintenanceServer();
 } else {
   const backendEntry = path.join(root, 'backend', 'dist', 'server.js');

@@ -100,7 +100,7 @@ export function loadConfig(): AppConfig {
     publicDir,
     seedPath,
     maintenance: {
-      enabled: parseBoolEnv(process.env.TTB_MAINTENANCE, true),
+      enabled: parseBoolEnv(process.env.TTB_MAINTENANCE, false),
       title:
         String(process.env.TTB_MAINTENANCE_TITLE || '').trim() ||
         'Hệ thống đang tạm dừng để bảo trì',
